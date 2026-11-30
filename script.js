@@ -415,11 +415,11 @@ document.addEventListener("DOMContentLoaded", () => {
   const showroomFileInput = document.getElementById("showroomFileInput");
 
   const showroomPhotos = [
-    { title: "Muscat Showroom View 1", src: "images/showroom-1.jpeg" },
-    { title: "Muscat Showroom View 2", src: "images/showroom-2.jpeg" },
-    { title: "Muscat Showroom View 3", src: "images/showroom-3.jpeg" },
-    { title: "Muscat Showroom View 4", src: "images/showroom-4.jpeg" },
-    { title: "Muscat Showroom View 5", src: "images/showroom-5.jpeg" }
+    { title: "Muscat Showroom View 1", src: "showroom-1.jpeg" },
+    { title: "Muscat Showroom View 2", src: "showroom-2.jpeg" },
+    { title: "Muscat Showroom View 3", src: "showroom-3.jpeg" },
+    { title: "Muscat Showroom View 4", src: "showroom-4.jpeg" },
+    { title: "Muscat Showroom View 5", src: "showroom-5.jpeg" }
   ];
 
   let currentSlide = 0;
