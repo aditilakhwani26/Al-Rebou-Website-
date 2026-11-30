@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products &amp; Brands We Use | Al Rebou Engineering &amp; Trading</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <div class="top-left">
+        <span>AL REBOU ELEC. SWITCHGEAR ASSEMBLY LLC (U.A.E.)</span>
+        <a href="https://alrebou.com" target="_blank" rel="noopener noreferrer" class="top-link-pill">Visit Parent Website &#8599;</a>
+      </div>
+      <div class="top-right">
+        <span>EST. MARCH <span class="shine-year">2005</span></span>
+        <span class="sep">|</span>
+        <span>MUSCAT, SULTANATE OF OMAN</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Al Rebou Engineering Home">
+        <img
+          src="https://alrebou.com/wp-content/uploads/2022/10/cropped-alrebou-group-logo-300x130-1.png"
+          alt="Al Rebou Group"
+          class="brand-logo"
+        />
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html#about">About Us</a>
+        <a href="index.html#showroom">Oman Showroom</a>
+        <a href="products.html" class="active">Products &amp; Trading</a>
+        <a href="brands.html">Brands &amp; Partners</a>
+        <a href="certificates.html">Certificates</a>
+        <a href="branches.html">Our Branches</a>
+        <a href="https://alrebou.com/our-projects/" target="_blank" rel="noopener noreferrer">Our Projects &#8599;</a>
+        <a href="index.html#contact" class="nav-cta">Visit Showroom</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="subpage-wrap">
+    <div class="container">
+      <div class="page-head">
+        <span class="eyebrow">ELECTRICAL TRADING CATALOG</span>
+        <h1>Products &amp; Brands We Use</h1>
+        <p>Select a category tab below to view its separate product list and partner brand logos.</p>
+      </div>
+
+      <div class="category-selector-tabs" id="productsPageTabs">
+        <button type="button" class="cat-tab-btn active" data-cat-key="switchgear">SWITCHGEAR COMPONENTS</button>
+        <button type="button" class="cat-tab-btn" data-cat-key="cables">CABLES &amp; WIRES ACCESSORIES</button>
+        <button type="button" class="cat-tab-btn" data-cat-key="lighting">LIGHTING SOLUTIONS</button>
+      </div>
+
+      <div class="single-category-panel" id="fullProductsPanel"></div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <a href="index.html">Back to Home &#8594;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
